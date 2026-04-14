@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Private Flipbook</title>
+
+  <!-- Mobile responsiveness -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔐 Password Overlay -->
+<div id="overlay">
+  <div class="login-box">
+    <input type="text" id="passwordInput" placeholder="hello...">
+    <p id="errorMsg"></p>
+  </div>
+</div>
+
+<!-- 📖 Flipbook -->
+<div id="bookContainer">
+
+  <!-- Book -->
+  <div id="book">
+
+    <!-- Pages -->
+    <div class="page"><img src="images/1.png" alt=""></div>
+    <div class="page"><img src="images/2.png" alt=""></div>
+    <div class="page"><img src="images/3.png" alt=""></div>
+    <div class="page"><img src="images/4.png" alt=""></div>
+    <div class="page"><img src="images/5.png" alt=""></div>
+
+  </div>
+
+  <!-- Navigation Zones -->
+  <div id="navLeft"></div>
+  <div id="navRight"></div>
+
+</div>
+
+<!-- Flipbook Library -->
+<script src="https://unpkg.com/page-flip/dist/js/page-flip.browser.js"></script>
+
+<!-- Your Script -->
+<script src="script.js"></script>
+
+</body>
+</html>
